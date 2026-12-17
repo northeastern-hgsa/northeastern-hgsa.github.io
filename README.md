@@ -1,3 +1,3 @@
-# HIST 7370 Readings and Methods in Digital History
+# History Graduate Student Association
 
-Course Website for Colleen Nugent McLean's Spring 2027 course, HIST 7370: Readings and Methods in Digital History
+Website for Northeastern's HGSA
