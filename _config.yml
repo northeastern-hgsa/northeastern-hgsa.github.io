@@ -1,9 +1,8 @@
-title: "HIST 7370"
-description: "Readings and Methods in Digital History"
-url: "https://clnugentmclean.github.io"
-baseurl: "/hist7370"
+title: "NU HGSA"
+description: "Northeastern University's History Graduate Student Association"
+url: "https://northeastern-hgsa.github.io"
 remote_theme: "mmistakes/minimal-mistakes"
-minimal_mistakes_skin: "contrast"
+minimal_mistakes_skin: "aqua"
 
 plugins:
   - jekyll-remote-theme
