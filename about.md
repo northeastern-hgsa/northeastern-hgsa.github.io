@@ -3,5 +3,5 @@ title: "About"
 layout: single
 permalink: /about/
 ---
-# About the HGSA
+##### About the HGSA
 
