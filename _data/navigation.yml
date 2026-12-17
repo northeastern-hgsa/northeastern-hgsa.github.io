@@ -4,10 +4,7 @@ main:
 
   - title: "About"
     url: /about/
-    
-  - title: "Events"
-    url: /events/
-  
+
   - title: "Resources"
     children:
       - title: "Resources"
@@ -18,7 +15,10 @@ main:
         url: /resources/grad-certificates/
       - title: "Fieldwork"
         url: /resources/fieldwork/
-
+    
+  - title: "Events"
+    url: /events/
+  
     
 
 
